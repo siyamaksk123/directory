@@ -1,10 +1,3 @@
-#!/usr/bin/env python3
-"""
-ایجاد 100 میلیون دایرکتوری با ساختار فشرده و سریع
-نام دایرکتوری‌ها: 1 تا 100000000
-ساختار: ./data/xxx/xxx/xxx/id
-"""
-
 import os
 import sys
 import time
@@ -13,15 +6,8 @@ from pathlib import Path
 import multiprocessing as mp
 
 def create_hierarchical_dir(dir_id, base_path):
-    """
-    ایجاد یک دایرکتوری با ساختار هیرارشی فشرده
-    ساختار: base/xxx/xxx/xxx/id
-    مثال: 12345678 -> data/012/345/678/12345678
-    """
-    # تبدیل به رشته 9 رقمی با صفر در ابتدا
     dir_str = f"{dir_id:09d}"
     
-    # تقسیم به 3 بخش 3 رقمی
     part1 = dir_str[0:3]
     part2 = dir_str[3:6]
     part3 = dir_str[6:9]
